@@ -2,6 +2,7 @@
 
 **Guide**
 - [Getting started](Getting-Started)
+- [CartPole tutorial](CartPole-Tutorial)
 - [Recording a run](Recording-a-Run)
 - [evosax and EvoTorch](evosax-and-EvoTorch)
 - [Using the viewer](Using-the-Viewer)

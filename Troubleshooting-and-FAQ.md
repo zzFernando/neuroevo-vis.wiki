@@ -44,7 +44,7 @@ No. All individuals must have the same number of weights. The same applies to an
 
 ### Can I use it for reinforcement learning?
 
-Yes, if the policy has a fixed number of weights and the fitness is one number, such as the episode return. The viewer shows the map, the fitness and the rank, but does not draw the policy network.
+Yes, if the policy has a fixed number of weights and the fitness is one number, such as the episode return. The viewer shows the map, the fitness and the rank, but does not draw the policy network. See the [CartPole tutorial](CartPole-Tutorial).
 
 ### Does it have to be neuroevolution?
 
