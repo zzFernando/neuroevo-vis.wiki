@@ -1,12 +1,33 @@
+Copy the entries below into your `.bib` file. They use `\url`, which needs the LaTeX package `url` or `hyperref`.
+
 ## Software
 
-Use **Cite this repository** on the [repository page](https://github.com/zzFernando/neuroevo-vis), which exports APA and BibTeX from [CITATION.cff](https://github.com/zzFernando/neuroevo-vis/blob/main/CITATION.cff). Mention the version you used (`pip show neuroevo-vis`).
+```bibtex
+@misc{neuroevovis,
+  author       = {da Silveira, Fernando Souza},
+  title        = {{neuroevo-vis}: interactive viewer of projected population redistribution fields for neuroevolution runs},
+  year         = {2026},
+  howpublished = {\url{https://github.com/zzFernando/neuroevo-vis}},
+  note         = {Version 1.0.80}
+}
+```
+
+Replace the version with the one you used (`pip show neuroevo-vis`). For other formats, use **Cite this repository** on the [repository page](https://github.com/zzFernando/neuroevo-vis).
 
 ## Data
 
 The recorded runs shown at [kavinsky.net/neuroevo-vis](https://kavinsky.net/neuroevo-vis) come from this dataset (CC BY 4.0; the MNIST files it includes remain under their original terms):
 
-> Souza da Silveira, F. (2026). *Beyond Fitness Curves: input runs and scaling embeddings for the MSc dissertation* (v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24443810
+```bibtex
+@misc{neuroevovisdata,
+  author       = {da Silveira, Fernando Souza},
+  title        = {{Beyond Fitness Curves}: input runs and scaling embeddings for the {MSc} dissertation},
+  year         = {2026},
+  howpublished = {Zenodo, \url{https://doi.org/10.5281/zenodo.24443810}},
+  note         = {Data set, version v1},
+  doi          = {10.5281/zenodo.24443810}
+}
+```
 
 The viewer reads the MNIST networks from a second dataset, [neuroevo-vis-weights](https://huggingface.co/datasets/zzfernando/neuroevo-vis-weights) on Hugging Face. It holds the same weights quantised to 8 bits, for display. For any analysis, use and cite the Zenodo dataset, which holds the full-precision populations.
 
