@@ -64,6 +64,5 @@ On a machine without a browser, such as a cluster node, run `build` there, copy 
 
 ## Next steps
 
-- [CartPole tutorial](CartPole-Tutorial), a complete example
 - [Recording a run](Recording-a-Run) from your own code
 - [Reading the map](Reading-the-Map)

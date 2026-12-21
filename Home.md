@@ -11,7 +11,6 @@ It has two parts: a Python package that records and processes a run, and a viewe
 | I want to | Page |
 |---|---|
 | install the tool and see a first result | [Getting started](Getting-Started) |
-| follow a complete example on a control task | [CartPole tutorial](CartPole-Tutorial) |
 | record my own experiment | [Recording a run](Recording-a-Run) |
 | record an evosax or EvoTorch experiment | [evosax and EvoTorch](evosax-and-EvoTorch) |
 | learn the controls of the viewer | [Using the viewer](Using-the-Viewer) |
